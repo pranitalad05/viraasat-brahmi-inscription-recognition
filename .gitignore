@@ -1,0 +1,6 @@
+dataset/
+runs/
+venv/
+models/
+__pycache__/
+
