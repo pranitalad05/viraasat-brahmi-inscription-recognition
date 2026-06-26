@@ -1,0 +1,1742 @@
+{
+  "0": {
+    "devanagari": "अ",
+    "iast": "a",
+    "description": "Class अ"
+  },
+  "1": {
+    "devanagari": "आ",
+    "iast": "ā",
+    "description": "Class आ"
+  },
+  "2": {
+    "devanagari": "इ",
+    "iast": "i",
+    "description": "Class इ"
+  },
+  "3": {
+    "devanagari": "ए",
+    "iast": "e",
+    "description": "Class ए"
+  },
+  "4": {
+    "devanagari": "ओ",
+    "iast": "o",
+    "description": "Class ओ"
+  },
+  "5": {
+    "devanagari": "क",
+    "iast": "ka",
+    "description": "Class क"
+  },
+  "6": {
+    "devanagari": "कं",
+    "iast": "kaṃ",
+    "description": "Class कं"
+  },
+  "7": {
+    "devanagari": "का",
+    "iast": "kā",
+    "description": "Class का"
+  },
+  "8": {
+    "devanagari": "कि",
+    "iast": "ki",
+    "description": "Class कि"
+  },
+  "9": {
+    "devanagari": "की",
+    "iast": "kī",
+    "description": "Class की"
+  },
+  "10": {
+    "devanagari": "कु",
+    "iast": "ku",
+    "description": "Class कु"
+  },
+  "11": {
+    "devanagari": "कू",
+    "iast": "kū",
+    "description": "Class कू"
+  },
+  "12": {
+    "devanagari": "के",
+    "iast": "ke",
+    "description": "Class के"
+  },
+  "13": {
+    "devanagari": "कै",
+    "iast": "kai",
+    "description": "Class कै"
+  },
+  "14": {
+    "devanagari": "को",
+    "iast": "ko",
+    "description": "Class को"
+  },
+  "15": {
+    "devanagari": "क्य",
+    "iast": "kya",
+    "description": "Class क्य"
+  },
+  "16": {
+    "devanagari": "क्र",
+    "iast": "kra",
+    "description": "Class क्र"
+  },
+  "17": {
+    "devanagari": "ख",
+    "iast": "kha",
+    "description": "Class ख"
+  },
+  "18": {
+    "devanagari": "खं",
+    "iast": "khaṃ",
+    "description": "Class खं"
+  },
+  "19": {
+    "devanagari": "खा",
+    "iast": "khā",
+    "description": "Class खा"
+  },
+  "20": {
+    "devanagari": "खि",
+    "iast": "khi",
+    "description": "Class खि"
+  },
+  "21": {
+    "devanagari": "खी",
+    "iast": "khī",
+    "description": "Class खी"
+  },
+  "22": {
+    "devanagari": "खु",
+    "iast": "khu",
+    "description": "Class खु"
+  },
+  "23": {
+    "devanagari": "खू",
+    "iast": "khū",
+    "description": "Class खू"
+  },
+  "24": {
+    "devanagari": "खे",
+    "iast": "khe",
+    "description": "Class खे"
+  },
+  "25": {
+    "devanagari": "खै",
+    "iast": "khai",
+    "description": "Class खै"
+  },
+  "26": {
+    "devanagari": "खो",
+    "iast": "kho",
+    "description": "Class खो"
+  },
+  "27": {
+    "devanagari": "ख्य",
+    "iast": "khya",
+    "description": "Class ख्य"
+  },
+  "28": {
+    "devanagari": "ख्व",
+    "iast": "khva",
+    "description": "Class ख्व"
+  },
+  "29": {
+    "devanagari": "ग",
+    "iast": "ga",
+    "description": "Class ग"
+  },
+  "30": {
+    "devanagari": "गं",
+    "iast": "gaṃ",
+    "description": "Class गं"
+  },
+  "31": {
+    "devanagari": "गा",
+    "iast": "gā",
+    "description": "Class गा"
+  },
+  "32": {
+    "devanagari": "गि",
+    "iast": "gi",
+    "description": "Class गि"
+  },
+  "33": {
+    "devanagari": "गी",
+    "iast": "gī",
+    "description": "Class गी"
+  },
+  "34": {
+    "devanagari": "गु",
+    "iast": "gu",
+    "description": "Class गु"
+  },
+  "35": {
+    "devanagari": "गू",
+    "iast": "gū",
+    "description": "Class गू"
+  },
+  "36": {
+    "devanagari": "गे",
+    "iast": "ge",
+    "description": "Class गे"
+  },
+  "37": {
+    "devanagari": "गै",
+    "iast": "gai",
+    "description": "Class गै"
+  },
+  "38": {
+    "devanagari": "गो",
+    "iast": "go",
+    "description": "Class गो"
+  },
+  "39": {
+    "devanagari": "ग्य",
+    "iast": "gya",
+    "description": "Class ग्य"
+  },
+  "40": {
+    "devanagari": "घ",
+    "iast": "gha",
+    "description": "Class घ"
+  },
+  "41": {
+    "devanagari": "घं",
+    "iast": "ghaṃ",
+    "description": "Class घं"
+  },
+  "42": {
+    "devanagari": "घा",
+    "iast": "ghā",
+    "description": "Class घा"
+  },
+  "43": {
+    "devanagari": "घि",
+    "iast": "ghi",
+    "description": "Class घि"
+  },
+  "44": {
+    "devanagari": "घी",
+    "iast": "ghī",
+    "description": "Class घी"
+  },
+  "45": {
+    "devanagari": "घु",
+    "iast": "ghu",
+    "description": "Class घु"
+  },
+  "46": {
+    "devanagari": "घू",
+    "iast": "ghū",
+    "description": "Class घू"
+  },
+  "47": {
+    "devanagari": "घे",
+    "iast": "ghe",
+    "description": "Class घे"
+  },
+  "48": {
+    "devanagari": "घै",
+    "iast": "ghai",
+    "description": "Class घै"
+  },
+  "49": {
+    "devanagari": "घो",
+    "iast": "gho",
+    "description": "Class घो"
+  },
+  "50": {
+    "devanagari": "च",
+    "iast": "ca",
+    "description": "Class च"
+  },
+  "51": {
+    "devanagari": "चं",
+    "iast": "caṃ",
+    "description": "Class चं"
+  },
+  "52": {
+    "devanagari": "चा",
+    "iast": "cā",
+    "description": "Class चा"
+  },
+  "53": {
+    "devanagari": "चि",
+    "iast": "ci",
+    "description": "Class चि"
+  },
+  "54": {
+    "devanagari": "ची",
+    "iast": "cī",
+    "description": "Class ची"
+  },
+  "55": {
+    "devanagari": "चु",
+    "iast": "cu",
+    "description": "Class चु"
+  },
+  "56": {
+    "devanagari": "चू",
+    "iast": "cū",
+    "description": "Class चू"
+  },
+  "57": {
+    "devanagari": "चे",
+    "iast": "ce",
+    "description": "Class चे"
+  },
+  "58": {
+    "devanagari": "चै",
+    "iast": "cai",
+    "description": "Class चै"
+  },
+  "59": {
+    "devanagari": "चो",
+    "iast": "co",
+    "description": "Class चो"
+  },
+  "60": {
+    "devanagari": "च्य",
+    "iast": "cya",
+    "description": "Class च्य"
+  },
+  "61": {
+    "devanagari": "छ",
+    "iast": "cha",
+    "description": "Class छ"
+  },
+  "62": {
+    "devanagari": "छं",
+    "iast": "chaṃ",
+    "description": "Class छं"
+  },
+  "63": {
+    "devanagari": "छा",
+    "iast": "chā",
+    "description": "Class छा"
+  },
+  "64": {
+    "devanagari": "छि",
+    "iast": "chi",
+    "description": "Class छि"
+  },
+  "65": {
+    "devanagari": "छी",
+    "iast": "chī",
+    "description": "Class छी"
+  },
+  "66": {
+    "devanagari": "छु",
+    "iast": "chu",
+    "description": "Class छु"
+  },
+  "67": {
+    "devanagari": "छू",
+    "iast": "chū",
+    "description": "Class छू"
+  },
+  "68": {
+    "devanagari": "छे",
+    "iast": "che",
+    "description": "Class छे"
+  },
+  "69": {
+    "devanagari": "छै",
+    "iast": "chai",
+    "description": "Class छै"
+  },
+  "70": {
+    "devanagari": "छो",
+    "iast": "cho",
+    "description": "Class छो"
+  },
+  "71": {
+    "devanagari": "ज",
+    "iast": "ja",
+    "description": "Class ज"
+  },
+  "72": {
+    "devanagari": "जं",
+    "iast": "jaṃ",
+    "description": "Class जं"
+  },
+  "73": {
+    "devanagari": "जा",
+    "iast": "jā",
+    "description": "Class जा"
+  },
+  "74": {
+    "devanagari": "जि",
+    "iast": "ji",
+    "description": "Class जि"
+  },
+  "75": {
+    "devanagari": "जी",
+    "iast": "jī",
+    "description": "Class जी"
+  },
+  "76": {
+    "devanagari": "जु",
+    "iast": "ju",
+    "description": "Class जु"
+  },
+  "77": {
+    "devanagari": "जू",
+    "iast": "jū",
+    "description": "Class जू"
+  },
+  "78": {
+    "devanagari": "जे",
+    "iast": "je",
+    "description": "Class जे"
+  },
+  "79": {
+    "devanagari": "जै",
+    "iast": "jai",
+    "description": "Class जै"
+  },
+  "80": {
+    "devanagari": "जो",
+    "iast": "jo",
+    "description": "Class जो"
+  },
+  "81": {
+    "devanagari": "झ",
+    "iast": "jha",
+    "description": "Class झ"
+  },
+  "82": {
+    "devanagari": "झं",
+    "iast": "jhaṃ",
+    "description": "Class झं"
+  },
+  "83": {
+    "devanagari": "झा",
+    "iast": "jhā",
+    "description": "Class झा"
+  },
+  "84": {
+    "devanagari": "झि",
+    "iast": "jhi",
+    "description": "Class झि"
+  },
+  "85": {
+    "devanagari": "झी",
+    "iast": "jhī",
+    "description": "Class झी"
+  },
+  "86": {
+    "devanagari": "झु",
+    "iast": "jhu",
+    "description": "Class झु"
+  },
+  "87": {
+    "devanagari": "झू",
+    "iast": "jhū",
+    "description": "Class झू"
+  },
+  "88": {
+    "devanagari": "झे",
+    "iast": "jhe",
+    "description": "Class झे"
+  },
+  "89": {
+    "devanagari": "झै",
+    "iast": "jhai",
+    "description": "Class झै"
+  },
+  "90": {
+    "devanagari": "झो",
+    "iast": "jho",
+    "description": "Class झो"
+  },
+  "91": {
+    "devanagari": "ट",
+    "iast": "ṭa",
+    "description": "Class ट"
+  },
+  "92": {
+    "devanagari": "टं",
+    "iast": "ṭaṃ",
+    "description": "Class टं"
+  },
+  "93": {
+    "devanagari": "टा",
+    "iast": "ṭā",
+    "description": "Class टा"
+  },
+  "94": {
+    "devanagari": "टि",
+    "iast": "ṭi",
+    "description": "Class टि"
+  },
+  "95": {
+    "devanagari": "टी",
+    "iast": "ṭī",
+    "description": "Class टी"
+  },
+  "96": {
+    "devanagari": "टु",
+    "iast": "ṭu",
+    "description": "Class टु"
+  },
+  "97": {
+    "devanagari": "टू",
+    "iast": "ṭū",
+    "description": "Class टू"
+  },
+  "98": {
+    "devanagari": "टे",
+    "iast": "ṭe",
+    "description": "Class टे"
+  },
+  "99": {
+    "devanagari": "टै",
+    "iast": "ṭai",
+    "description": "Class टै"
+  },
+  "100": {
+    "devanagari": "टो",
+    "iast": "ṭo",
+    "description": "Class टो"
+  },
+  "101": {
+    "devanagari": "ठ",
+    "iast": "ṭha",
+    "description": "Class ठ"
+  },
+  "102": {
+    "devanagari": "ठं",
+    "iast": "ṭhaṃ",
+    "description": "Class ठं"
+  },
+  "103": {
+    "devanagari": "ठा",
+    "iast": "ṭhā",
+    "description": "Class ठा"
+  },
+  "104": {
+    "devanagari": "ठि",
+    "iast": "ṭhi",
+    "description": "Class ठि"
+  },
+  "105": {
+    "devanagari": "ठी",
+    "iast": "ṭhī",
+    "description": "Class ठी"
+  },
+  "106": {
+    "devanagari": "ठु",
+    "iast": "ṭhu",
+    "description": "Class ठु"
+  },
+  "107": {
+    "devanagari": "ठू",
+    "iast": "ṭhū",
+    "description": "Class ठू"
+  },
+  "108": {
+    "devanagari": "ठे",
+    "iast": "ṭhe",
+    "description": "Class ठे"
+  },
+  "109": {
+    "devanagari": "ठै",
+    "iast": "ṭhai",
+    "description": "Class ठै"
+  },
+  "110": {
+    "devanagari": "ठो",
+    "iast": "ṭho",
+    "description": "Class ठो"
+  },
+  "111": {
+    "devanagari": "ड",
+    "iast": "ḍa",
+    "description": "Class ड"
+  },
+  "112": {
+    "devanagari": "डं",
+    "iast": "ḍaṃ",
+    "description": "Class डं"
+  },
+  "113": {
+    "devanagari": "डा",
+    "iast": "ḍā",
+    "description": "Class डा"
+  },
+  "114": {
+    "devanagari": "डि",
+    "iast": "ḍi",
+    "description": "Class डि"
+  },
+  "115": {
+    "devanagari": "डी",
+    "iast": "ḍī",
+    "description": "Class डी"
+  },
+  "116": {
+    "devanagari": "डु",
+    "iast": "ḍu",
+    "description": "Class डु"
+  },
+  "117": {
+    "devanagari": "डू",
+    "iast": "ḍū",
+    "description": "Class डू"
+  },
+  "118": {
+    "devanagari": "डे",
+    "iast": "ḍe",
+    "description": "Class डे"
+  },
+  "119": {
+    "devanagari": "डै",
+    "iast": "ḍai",
+    "description": "Class डै"
+  },
+  "120": {
+    "devanagari": "डो",
+    "iast": "ḍo",
+    "description": "Class डो"
+  },
+  "121": {
+    "devanagari": "ढ",
+    "iast": "ḍha",
+    "description": "Class ढ"
+  },
+  "122": {
+    "devanagari": "ढं",
+    "iast": "ḍhaṃ",
+    "description": "Class ढं"
+  },
+  "123": {
+    "devanagari": "ढा",
+    "iast": "ḍhā",
+    "description": "Class ढा"
+  },
+  "124": {
+    "devanagari": "ढि",
+    "iast": "ḍhi",
+    "description": "Class ढि"
+  },
+  "125": {
+    "devanagari": "ढी",
+    "iast": "ḍhī",
+    "description": "Class ढी"
+  },
+  "126": {
+    "devanagari": "ढु",
+    "iast": "ḍhu",
+    "description": "Class ढु"
+  },
+  "127": {
+    "devanagari": "ढू",
+    "iast": "ḍhū",
+    "description": "Class ढू"
+  },
+  "128": {
+    "devanagari": "ढे",
+    "iast": "ḍhe",
+    "description": "Class ढे"
+  },
+  "129": {
+    "devanagari": "ढै",
+    "iast": "ḍhai",
+    "description": "Class ढै"
+  },
+  "130": {
+    "devanagari": "ढो",
+    "iast": "ḍho",
+    "description": "Class ढो"
+  },
+  "131": {
+    "devanagari": "ण",
+    "iast": "ṇa",
+    "description": "Class ण"
+  },
+  "132": {
+    "devanagari": "णं",
+    "iast": "ṇaṃ",
+    "description": "Class णं"
+  },
+  "133": {
+    "devanagari": "णा",
+    "iast": "ṇā",
+    "description": "Class णा"
+  },
+  "134": {
+    "devanagari": "णि",
+    "iast": "ṇi",
+    "description": "Class णि"
+  },
+  "135": {
+    "devanagari": "णी",
+    "iast": "ṇī",
+    "description": "Class णी"
+  },
+  "136": {
+    "devanagari": "णु",
+    "iast": "ṇu",
+    "description": "Class णु"
+  },
+  "137": {
+    "devanagari": "णू",
+    "iast": "ṇū",
+    "description": "Class णू"
+  },
+  "138": {
+    "devanagari": "णे",
+    "iast": "ṇe",
+    "description": "Class णे"
+  },
+  "139": {
+    "devanagari": "णै",
+    "iast": "ṇai",
+    "description": "Class णै"
+  },
+  "140": {
+    "devanagari": "णो",
+    "iast": "ṇo",
+    "description": "Class णो"
+  },
+  "141": {
+    "devanagari": "त",
+    "iast": "ta",
+    "description": "Class त"
+  },
+  "142": {
+    "devanagari": "तं",
+    "iast": "taṃ",
+    "description": "Class तं"
+  },
+  "143": {
+    "devanagari": "ता",
+    "iast": "tā",
+    "description": "Class ता"
+  },
+  "144": {
+    "devanagari": "ति",
+    "iast": "ti",
+    "description": "Class ति"
+  },
+  "145": {
+    "devanagari": "ती",
+    "iast": "tī",
+    "description": "Class ती"
+  },
+  "146": {
+    "devanagari": "तु",
+    "iast": "tu",
+    "description": "Class तु"
+  },
+  "147": {
+    "devanagari": "तू",
+    "iast": "tū",
+    "description": "Class तू"
+  },
+  "148": {
+    "devanagari": "ते",
+    "iast": "te",
+    "description": "Class ते"
+  },
+  "149": {
+    "devanagari": "तै",
+    "iast": "tai",
+    "description": "Class तै"
+  },
+  "150": {
+    "devanagari": "तो",
+    "iast": "to",
+    "description": "Class तो"
+  },
+  "151": {
+    "devanagari": "त्य",
+    "iast": "tya",
+    "description": "Class त्य"
+  },
+  "152": {
+    "devanagari": "त्र",
+    "iast": "tra",
+    "description": "Class त्र"
+  },
+  "153": {
+    "devanagari": "त्व",
+    "iast": "tva",
+    "description": "Class त्व"
+  },
+  "154": {
+    "devanagari": "थ",
+    "iast": "tha",
+    "description": "Class थ"
+  },
+  "155": {
+    "devanagari": "थं",
+    "iast": "thaṃ",
+    "description": "Class थं"
+  },
+  "156": {
+    "devanagari": "था",
+    "iast": "thā",
+    "description": "Class था"
+  },
+  "157": {
+    "devanagari": "थि",
+    "iast": "thi",
+    "description": "Class थि"
+  },
+  "158": {
+    "devanagari": "थी",
+    "iast": "thī",
+    "description": "Class थी"
+  },
+  "159": {
+    "devanagari": "थु",
+    "iast": "thu",
+    "description": "Class थु"
+  },
+  "160": {
+    "devanagari": "थू",
+    "iast": "thū",
+    "description": "Class थू"
+  },
+  "161": {
+    "devanagari": "थे",
+    "iast": "the",
+    "description": "Class थे"
+  },
+  "162": {
+    "devanagari": "थै",
+    "iast": "thai",
+    "description": "Class थै"
+  },
+  "163": {
+    "devanagari": "थो",
+    "iast": "tho",
+    "description": "Class थो"
+  },
+  "164": {
+    "devanagari": "द",
+    "iast": "da",
+    "description": "Class द"
+  },
+  "165": {
+    "devanagari": "दं",
+    "iast": "daṃ",
+    "description": "Class दं"
+  },
+  "166": {
+    "devanagari": "दा",
+    "iast": "dā",
+    "description": "Class दा"
+  },
+  "167": {
+    "devanagari": "दि",
+    "iast": "di",
+    "description": "Class दि"
+  },
+  "168": {
+    "devanagari": "दी",
+    "iast": "dī",
+    "description": "Class दी"
+  },
+  "169": {
+    "devanagari": "दु",
+    "iast": "du",
+    "description": "Class दु"
+  },
+  "170": {
+    "devanagari": "दू",
+    "iast": "dū",
+    "description": "Class दू"
+  },
+  "171": {
+    "devanagari": "दे",
+    "iast": "de",
+    "description": "Class दे"
+  },
+  "172": {
+    "devanagari": "दै",
+    "iast": "dai",
+    "description": "Class दै"
+  },
+  "173": {
+    "devanagari": "दो",
+    "iast": "do",
+    "description": "Class दो"
+  },
+  "174": {
+    "devanagari": "द्र",
+    "iast": "dra",
+    "description": "Class द्र"
+  },
+  "175": {
+    "devanagari": "द्व",
+    "iast": "dva",
+    "description": "Class द्व"
+  },
+  "176": {
+    "devanagari": "ध",
+    "iast": "dha",
+    "description": "Class ध"
+  },
+  "177": {
+    "devanagari": "धं",
+    "iast": "dhaṃ",
+    "description": "Class धं"
+  },
+  "178": {
+    "devanagari": "धा",
+    "iast": "dhā",
+    "description": "Class धा"
+  },
+  "179": {
+    "devanagari": "धि",
+    "iast": "dhi",
+    "description": "Class धि"
+  },
+  "180": {
+    "devanagari": "धी",
+    "iast": "dhī",
+    "description": "Class धी"
+  },
+  "181": {
+    "devanagari": "धु",
+    "iast": "dhu",
+    "description": "Class धु"
+  },
+  "182": {
+    "devanagari": "धू",
+    "iast": "dhū",
+    "description": "Class धू"
+  },
+  "183": {
+    "devanagari": "धे",
+    "iast": "dhe",
+    "description": "Class धे"
+  },
+  "184": {
+    "devanagari": "धै",
+    "iast": "dhai",
+    "description": "Class धै"
+  },
+  "185": {
+    "devanagari": "धो",
+    "iast": "dho",
+    "description": "Class धो"
+  },
+  "186": {
+    "devanagari": "ध्य",
+    "iast": "dhya",
+    "description": "Class ध्य"
+  },
+  "187": {
+    "devanagari": "न",
+    "iast": "na",
+    "description": "Class न"
+  },
+  "188": {
+    "devanagari": "नं",
+    "iast": "naṃ",
+    "description": "Class नं"
+  },
+  "189": {
+    "devanagari": "ना",
+    "iast": "nā",
+    "description": "Class ना"
+  },
+  "190": {
+    "devanagari": "नि",
+    "iast": "ni",
+    "description": "Class नि"
+  },
+  "191": {
+    "devanagari": "नी",
+    "iast": "nī",
+    "description": "Class नी"
+  },
+  "192": {
+    "devanagari": "नु",
+    "iast": "nu",
+    "description": "Class नु"
+  },
+  "193": {
+    "devanagari": "नू",
+    "iast": "nū",
+    "description": "Class नू"
+  },
+  "194": {
+    "devanagari": "ने",
+    "iast": "ne",
+    "description": "Class ने"
+  },
+  "195": {
+    "devanagari": "नै",
+    "iast": "nai",
+    "description": "Class नै"
+  },
+  "196": {
+    "devanagari": "नो",
+    "iast": "no",
+    "description": "Class नो"
+  },
+  "197": {
+    "devanagari": "न्य",
+    "iast": "nya",
+    "description": "Class न्य"
+  },
+  "198": {
+    "devanagari": "प",
+    "iast": "pa",
+    "description": "Class प"
+  },
+  "199": {
+    "devanagari": "पं",
+    "iast": "paṃ",
+    "description": "Class पं"
+  },
+  "200": {
+    "devanagari": "पा",
+    "iast": "pā",
+    "description": "Class पा"
+  },
+  "201": {
+    "devanagari": "पि",
+    "iast": "pi",
+    "description": "Class पि"
+  },
+  "202": {
+    "devanagari": "पी",
+    "iast": "pī",
+    "description": "Class पी"
+  },
+  "203": {
+    "devanagari": "पु",
+    "iast": "pu",
+    "description": "Class पु"
+  },
+  "204": {
+    "devanagari": "पू",
+    "iast": "pū",
+    "description": "Class पू"
+  },
+  "205": {
+    "devanagari": "पे",
+    "iast": "pe",
+    "description": "Class पे"
+  },
+  "206": {
+    "devanagari": "पै",
+    "iast": "pai",
+    "description": "Class पै"
+  },
+  "207": {
+    "devanagari": "पो",
+    "iast": "po",
+    "description": "Class पो"
+  },
+  "208": {
+    "devanagari": "प्त",
+    "iast": "pta",
+    "description": "Class प्त"
+  },
+  "209": {
+    "devanagari": "प्र",
+    "iast": "pra",
+    "description": "Class प्र"
+  },
+  "210": {
+    "devanagari": "फ",
+    "iast": "pha",
+    "description": "Class फ"
+  },
+  "211": {
+    "devanagari": "फं",
+    "iast": "phaṃ",
+    "description": "Class फं"
+  },
+  "212": {
+    "devanagari": "फा",
+    "iast": "phā",
+    "description": "Class फा"
+  },
+  "213": {
+    "devanagari": "फि",
+    "iast": "phi",
+    "description": "Class फि"
+  },
+  "214": {
+    "devanagari": "फी",
+    "iast": "phī",
+    "description": "Class फी"
+  },
+  "215": {
+    "devanagari": "फु",
+    "iast": "phu",
+    "description": "Class फु"
+  },
+  "216": {
+    "devanagari": "फू",
+    "iast": "phū",
+    "description": "Class फू"
+  },
+  "217": {
+    "devanagari": "फे",
+    "iast": "phe",
+    "description": "Class फे"
+  },
+  "218": {
+    "devanagari": "फै",
+    "iast": "phai",
+    "description": "Class फै"
+  },
+  "219": {
+    "devanagari": "फो",
+    "iast": "pho",
+    "description": "Class फो"
+  },
+  "220": {
+    "devanagari": "ब",
+    "iast": "ba",
+    "description": "Class ब"
+  },
+  "221": {
+    "devanagari": "बं",
+    "iast": "baṃ",
+    "description": "Class बं"
+  },
+  "222": {
+    "devanagari": "बा",
+    "iast": "bā",
+    "description": "Class बा"
+  },
+  "223": {
+    "devanagari": "बि",
+    "iast": "bi",
+    "description": "Class बि"
+  },
+  "224": {
+    "devanagari": "बी",
+    "iast": "bī",
+    "description": "Class बी"
+  },
+  "225": {
+    "devanagari": "बु",
+    "iast": "bu",
+    "description": "Class बु"
+  },
+  "226": {
+    "devanagari": "बू",
+    "iast": "bū",
+    "description": "Class बू"
+  },
+  "227": {
+    "devanagari": "बे",
+    "iast": "be",
+    "description": "Class बे"
+  },
+  "228": {
+    "devanagari": "बै",
+    "iast": "bai",
+    "description": "Class बै"
+  },
+  "229": {
+    "devanagari": "बो",
+    "iast": "bo",
+    "description": "Class बो"
+  },
+  "230": {
+    "devanagari": "ब्रा",
+    "iast": "brā",
+    "description": "Class ब्रा"
+  },
+  "231": {
+    "devanagari": "भ",
+    "iast": "bha",
+    "description": "Class भ"
+  },
+  "232": {
+    "devanagari": "भं",
+    "iast": "bhaṃ",
+    "description": "Class भं"
+  },
+  "233": {
+    "devanagari": "भा",
+    "iast": "bhā",
+    "description": "Class भा"
+  },
+  "234": {
+    "devanagari": "भि",
+    "iast": "bhi",
+    "description": "Class भि"
+  },
+  "235": {
+    "devanagari": "भी",
+    "iast": "bhī",
+    "description": "Class भी"
+  },
+  "236": {
+    "devanagari": "भु",
+    "iast": "bhu",
+    "description": "Class भु"
+  },
+  "237": {
+    "devanagari": "भू",
+    "iast": "bhū",
+    "description": "Class भू"
+  },
+  "238": {
+    "devanagari": "भे",
+    "iast": "bhe",
+    "description": "Class भे"
+  },
+  "239": {
+    "devanagari": "भै",
+    "iast": "bhai",
+    "description": "Class भै"
+  },
+  "240": {
+    "devanagari": "भो",
+    "iast": "bho",
+    "description": "Class भो"
+  },
+  "241": {
+    "devanagari": "भ्य",
+    "iast": "bhya",
+    "description": "Class भ्य"
+  },
+  "242": {
+    "devanagari": "म",
+    "iast": "ma",
+    "description": "Class म"
+  },
+  "243": {
+    "devanagari": "मं",
+    "iast": "maṃ",
+    "description": "Class मं"
+  },
+  "244": {
+    "devanagari": "मा",
+    "iast": "mā",
+    "description": "Class मा"
+  },
+  "245": {
+    "devanagari": "मि",
+    "iast": "mi",
+    "description": "Class मि"
+  },
+  "246": {
+    "devanagari": "मी",
+    "iast": "mī",
+    "description": "Class मी"
+  },
+  "247": {
+    "devanagari": "मु",
+    "iast": "mu",
+    "description": "Class मु"
+  },
+  "248": {
+    "devanagari": "मू",
+    "iast": "mū",
+    "description": "Class मू"
+  },
+  "249": {
+    "devanagari": "मे",
+    "iast": "me",
+    "description": "Class मे"
+  },
+  "250": {
+    "devanagari": "मै",
+    "iast": "mai",
+    "description": "Class मै"
+  },
+  "251": {
+    "devanagari": "मो",
+    "iast": "mo",
+    "description": "Class मो"
+  },
+  "252": {
+    "devanagari": "म्य",
+    "iast": "mya",
+    "description": "Class म्य"
+  },
+  "253": {
+    "devanagari": "म्ह",
+    "iast": "mha",
+    "description": "Class म्ह"
+  },
+  "254": {
+    "devanagari": "य",
+    "iast": "ya",
+    "description": "Class य"
+  },
+  "255": {
+    "devanagari": "यं",
+    "iast": "yaṃ",
+    "description": "Class यं"
+  },
+  "256": {
+    "devanagari": "या",
+    "iast": "yā",
+    "description": "Class या"
+  },
+  "257": {
+    "devanagari": "यि",
+    "iast": "yi",
+    "description": "Class यि"
+  },
+  "258": {
+    "devanagari": "यी",
+    "iast": "yī",
+    "description": "Class यी"
+  },
+  "259": {
+    "devanagari": "यु",
+    "iast": "yu",
+    "description": "Class यु"
+  },
+  "260": {
+    "devanagari": "यू",
+    "iast": "yū",
+    "description": "Class यू"
+  },
+  "261": {
+    "devanagari": "ये",
+    "iast": "ye",
+    "description": "Class ये"
+  },
+  "262": {
+    "devanagari": "यै",
+    "iast": "yai",
+    "description": "Class यै"
+  },
+  "263": {
+    "devanagari": "यो",
+    "iast": "yo",
+    "description": "Class यो"
+  },
+  "264": {
+    "devanagari": "य्व",
+    "iast": "yva",
+    "description": "Class य्व"
+  },
+  "265": {
+    "devanagari": "र",
+    "iast": "ra",
+    "description": "Class र"
+  },
+  "266": {
+    "devanagari": "रं",
+    "iast": "raṃ",
+    "description": "Class रं"
+  },
+  "267": {
+    "devanagari": "रा",
+    "iast": "rā",
+    "description": "Class रा"
+  },
+  "268": {
+    "devanagari": "रि",
+    "iast": "ri",
+    "description": "Class रि"
+  },
+  "269": {
+    "devanagari": "री",
+    "iast": "rī",
+    "description": "Class री"
+  },
+  "270": {
+    "devanagari": "रु",
+    "iast": "ru",
+    "description": "Class रु"
+  },
+  "271": {
+    "devanagari": "रू",
+    "iast": "rū",
+    "description": "Class रू"
+  },
+  "272": {
+    "devanagari": "रे",
+    "iast": "re",
+    "description": "Class रे"
+  },
+  "273": {
+    "devanagari": "रै",
+    "iast": "rai",
+    "description": "Class रै"
+  },
+  "274": {
+    "devanagari": "रो",
+    "iast": "ro",
+    "description": "Class रो"
+  },
+  "275": {
+    "devanagari": "र्स",
+    "iast": "rsa",
+    "description": "Class र्स"
+  },
+  "276": {
+    "devanagari": "ल",
+    "iast": "la",
+    "description": "Class ल"
+  },
+  "277": {
+    "devanagari": "लं",
+    "iast": "laṃ",
+    "description": "Class लं"
+  },
+  "278": {
+    "devanagari": "ला",
+    "iast": "lā",
+    "description": "Class ला"
+  },
+  "279": {
+    "devanagari": "लि",
+    "iast": "li",
+    "description": "Class लि"
+  },
+  "280": {
+    "devanagari": "ली",
+    "iast": "lī",
+    "description": "Class ली"
+  },
+  "281": {
+    "devanagari": "लु",
+    "iast": "lu",
+    "description": "Class लु"
+  },
+  "282": {
+    "devanagari": "लू",
+    "iast": "lū",
+    "description": "Class लू"
+  },
+  "283": {
+    "devanagari": "ले",
+    "iast": "le",
+    "description": "Class ले"
+  },
+  "284": {
+    "devanagari": "लै",
+    "iast": "lai",
+    "description": "Class लै"
+  },
+  "285": {
+    "devanagari": "लो",
+    "iast": "lo",
+    "description": "Class लो"
+  },
+  "286": {
+    "devanagari": "व",
+    "iast": "va",
+    "description": "Class व"
+  },
+  "287": {
+    "devanagari": "वं",
+    "iast": "vaṃ",
+    "description": "Class वं"
+  },
+  "288": {
+    "devanagari": "वा",
+    "iast": "vā",
+    "description": "Class वा"
+  },
+  "289": {
+    "devanagari": "वि",
+    "iast": "vi",
+    "description": "Class वि"
+  },
+  "290": {
+    "devanagari": "वी",
+    "iast": "vī",
+    "description": "Class वी"
+  },
+  "291": {
+    "devanagari": "वु",
+    "iast": "vu",
+    "description": "Class वु"
+  },
+  "292": {
+    "devanagari": "वू",
+    "iast": "vū",
+    "description": "Class वू"
+  },
+  "293": {
+    "devanagari": "वे",
+    "iast": "ve",
+    "description": "Class वे"
+  },
+  "294": {
+    "devanagari": "वै",
+    "iast": "vai",
+    "description": "Class वै"
+  },
+  "295": {
+    "devanagari": "वो",
+    "iast": "vo",
+    "description": "Class वो"
+  },
+  "296": {
+    "devanagari": "व्य",
+    "iast": "vya",
+    "description": "Class व्य"
+  },
+  "297": {
+    "devanagari": "व्र",
+    "iast": "vra",
+    "description": "Class व्र"
+  },
+  "298": {
+    "devanagari": "श",
+    "iast": "śa",
+    "description": "Class श"
+  },
+  "299": {
+    "devanagari": "शं",
+    "iast": "śaṃ",
+    "description": "Class शं"
+  },
+  "300": {
+    "devanagari": "शा",
+    "iast": "śā",
+    "description": "Class शा"
+  },
+  "301": {
+    "devanagari": "शि",
+    "iast": "śi",
+    "description": "Class शि"
+  },
+  "302": {
+    "devanagari": "शी",
+    "iast": "śī",
+    "description": "Class शी"
+  },
+  "303": {
+    "devanagari": "शु",
+    "iast": "śu",
+    "description": "Class शु"
+  },
+  "304": {
+    "devanagari": "शू",
+    "iast": "śū",
+    "description": "Class शू"
+  },
+  "305": {
+    "devanagari": "शे",
+    "iast": "śe",
+    "description": "Class शे"
+  },
+  "306": {
+    "devanagari": "शै",
+    "iast": "śai",
+    "description": "Class शै"
+  },
+  "307": {
+    "devanagari": "शो",
+    "iast": "śo",
+    "description": "Class शो"
+  },
+  "308": {
+    "devanagari": "ष",
+    "iast": "ṣa",
+    "description": "Class ष"
+  },
+  "309": {
+    "devanagari": "षं",
+    "iast": "ṣaṃ",
+    "description": "Class षं"
+  },
+  "310": {
+    "devanagari": "षा",
+    "iast": "ṣā",
+    "description": "Class षा"
+  },
+  "311": {
+    "devanagari": "षि",
+    "iast": "ṣi",
+    "description": "Class षि"
+  },
+  "312": {
+    "devanagari": "षी",
+    "iast": "ṣī",
+    "description": "Class षी"
+  },
+  "313": {
+    "devanagari": "षु",
+    "iast": "ṣu",
+    "description": "Class षु"
+  },
+  "314": {
+    "devanagari": "षू",
+    "iast": "ṣū",
+    "description": "Class षू"
+  },
+  "315": {
+    "devanagari": "षे",
+    "iast": "ṣe",
+    "description": "Class षे"
+  },
+  "316": {
+    "devanagari": "षै",
+    "iast": "ṣai",
+    "description": "Class षै"
+  },
+  "317": {
+    "devanagari": "षो",
+    "iast": "ṣo",
+    "description": "Class षो"
+  },
+  "318": {
+    "devanagari": "स",
+    "iast": "sa",
+    "description": "Class स"
+  },
+  "319": {
+    "devanagari": "सं",
+    "iast": "saṃ",
+    "description": "Class सं"
+  },
+  "320": {
+    "devanagari": "सा",
+    "iast": "sā",
+    "description": "Class सा"
+  },
+  "321": {
+    "devanagari": "सि",
+    "iast": "si",
+    "description": "Class सि"
+  },
+  "322": {
+    "devanagari": "सी",
+    "iast": "sī",
+    "description": "Class सी"
+  },
+  "323": {
+    "devanagari": "सु",
+    "iast": "su",
+    "description": "Class सु"
+  },
+  "324": {
+    "devanagari": "सू",
+    "iast": "sū",
+    "description": "Class सू"
+  },
+  "325": {
+    "devanagari": "से",
+    "iast": "se",
+    "description": "Class से"
+  },
+  "326": {
+    "devanagari": "सै",
+    "iast": "sai",
+    "description": "Class सै"
+  },
+  "327": {
+    "devanagari": "सो",
+    "iast": "so",
+    "description": "Class सो"
+  },
+  "328": {
+    "devanagari": "स्ट",
+    "iast": "sṭa",
+    "description": "Class स्ट"
+  },
+  "329": {
+    "devanagari": "स्त",
+    "iast": "sta",
+    "description": "Class स्त"
+  },
+  "330": {
+    "devanagari": "स्प",
+    "iast": "spa",
+    "description": "Class स्प"
+  },
+  "331": {
+    "devanagari": "स्म",
+    "iast": "sma",
+    "description": "Class स्म"
+  },
+  "332": {
+    "devanagari": "स्य",
+    "iast": "sya",
+    "description": "Class स्य"
+  },
+  "333": {
+    "devanagari": "स्व",
+    "iast": "sva",
+    "description": "Class स्व"
+  },
+  "334": {
+    "devanagari": "ह",
+    "iast": "ha",
+    "description": "Class ह"
+  },
+  "335": {
+    "devanagari": "हं",
+    "iast": "haṃ",
+    "description": "Class हं"
+  },
+  "336": {
+    "devanagari": "हा",
+    "iast": "hā",
+    "description": "Class हा"
+  },
+  "337": {
+    "devanagari": "हि",
+    "iast": "hi",
+    "description": "Class हि"
+  },
+  "338": {
+    "devanagari": "ही",
+    "iast": "hī",
+    "description": "Class ही"
+  },
+  "339": {
+    "devanagari": "हु",
+    "iast": "hu",
+    "description": "Class हु"
+  },
+  "340": {
+    "devanagari": "हू",
+    "iast": "hū",
+    "description": "Class हू"
+  },
+  "341": {
+    "devanagari": "हे",
+    "iast": "he",
+    "description": "Class हे"
+  },
+  "342": {
+    "devanagari": "है",
+    "iast": "hai",
+    "description": "Class है"
+  },
+  "343": {
+    "devanagari": "हो",
+    "iast": "ho",
+    "description": "Class हो"
+  },
+  "344": {
+    "devanagari": "ह्म",
+    "iast": "hma",
+    "description": "Class ह्म"
+  },
+  "345": {
+    "devanagari": "ह्मी",
+    "iast": "hmī",
+    "description": "Class ह्मी"
+  },
+  "346": {
+    "devanagari": "ह्य",
+    "iast": "hya",
+    "description": "Class ह्य"
+  },
+  "347": {
+    "devanagari": "ह्व",
+    "iast": "hva",
+    "description": "Class ह्व"
+  }
+}
